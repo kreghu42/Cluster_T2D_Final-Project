@@ -48,7 +48,8 @@ Type 2 diabetes (T2D) risk variants fall into 8 genetic clusters (Suzuki et al.,
 |`Cluster_T2D_Project.ipynb` | Full analysis (R) |
 | `DECISION_LOG.md` | Every analysis decision and the reason for it |
 |`heatmap_enrichment.png` | Main figure: tissue x cluster enrichment |
-| `AI_use` | AI chat history and implementation plan|
+| `AI Implementation Plan.docx` | AI implementation plan |
+| `Custer_T2D_Final Project chat history` | AI chat history |
 | `README.md` | This file |
 
 Output tables and input data are in `~/P00_Final_Project_Data/data/`.
